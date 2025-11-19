@@ -6,15 +6,15 @@ from sys_ex import dump_sys_ex
 
 class Event:
     def __init__(self, delta: int, event_type: str, value: str):
-        self.delta = delta
-        self.event_type = event_type
-        self.value = value
+        self.delta: int = delta
+        self.event_type: str = event_type
+        self.value: str = value
 
 class Track:
     def __init__(self, track_no: int, chunk_type: str, chunk_length: int):
-        self.track_no = track_no
-        self.chunk_type = chunk_type
-        self.chunk_length = chunk_length
+        self.track_no: int = track_no
+        self.chunk_type: str = chunk_type
+        self.chunk_length: int = chunk_length
         self.event_list: list[Event] = []
 
 class SMF:
